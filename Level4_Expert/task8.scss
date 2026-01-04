@@ -1,0 +1,104 @@
+$display:flex;
+$justify-content: space-between;
+$flex-direction: column;
+$justify: space-around;
+$color:black;
+$background-color: lightblue;
+$dark:darkblue;
+$border-radius:5px;
+
+*{
+    text-align: center;
+}
+button{
+    &:hover{
+        transform: scale(1.1);
+    }
+    &:active{
+        opacity: 0.6;
+    }
+    &:focus{
+        font-size: larger;
+    }
+}
+.navbar{
+    display: $display;
+    justify-content: $justify-content;
+    padding: 20px;
+    ul{
+        display: flex;
+        justify-content: space-around;
+        gap:50px;
+        li{
+            text-decoration: none;
+            list-style-type: none;
+            cursor: pointer;
+        }
+    }
+}
+main{
+    #main-container{
+        background-image: url("https://images.unsplash.com/photo-1621839673705-6617adf9e890?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Y3NzfGVufDB8fDB8fHww");
+        display:$display;
+        flex-direction: $flex-direction;
+        justify-content: flex-start;
+        div{
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            button{
+                background-color: $dark;
+                color: white;
+                width: 200px;
+                height: 50px;
+                border-radius: $border-radius;
+            }
+        }
+    }
+    .cards{
+        display:$display;
+        justify-content: $justify;
+        div{
+            background-color: $background-color;
+            border: 2px solid $color;
+            width: 400px;
+            height: 300px;
+            img{
+                width: 400px;
+                height: 200px;
+            }
+        }
+    }
+    .gallery{
+        display:$display;
+        gap:100px;
+        justify-content: $justify;
+        img{
+            width: 300px;
+            height: 200px;
+        }
+    }
+    .final-container{
+        background-color: darkblue;
+        color: white;
+        padding: 20px;
+        height: 150px;
+        button{
+                background-color: $color;
+                color: white;
+                width: 150px;
+                height: 50px;
+                font-size: larger;
+                border-radius: $border-radius;
+            }
+    }
+}
+footer{
+    background-color: black;
+    color: white;
+    font-size: larger;
+    padding: 20px;
+    width: 100%;
+    height: 100px;
+}

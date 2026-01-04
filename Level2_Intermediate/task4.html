@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task-4</title>
+    <link rel="stylesheet" href="./task4.css">
+</head>
+<body>
+    
+    <div id="header">
+        <h2>Background Color Changer</h2>
+        <h2 id="hexcode">#000000</h2>
+    </div>
+    <div id="mainContainer" style="height: 500px;">
+        <h1>COGNIFYZ TECHNOLOGIES </h1>
+        <H1>TASK-4 (Interactive Button)</H1><br><br>
+        <button id="changecolor">Change Color</button>
+    </div>
+    
+
+
+    <script>
+        hex=[0,1,2,3,4,5,6,7,8,9,'A','B','C','D','E','F'];
+        document.querySelector("#changecolor").addEventListener('click',background)
+         function background(){
+            let s="#";
+            for(i=0;i<6;i++){
+                randomNumber=Math.floor(Math.random()*16)
+                s+=(hex[randomNumber])
+            }
+            document.getElementById("hexcode").innerText=s;
+            document.getElementById("mainContainer").style.backgroundColor=s;
+         }
+    </script>
+</body>
+</html>
